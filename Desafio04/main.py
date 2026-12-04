@@ -1,4 +1,4 @@
-from Bancodedados.Desafio04.CRUD import *
+from CRUD import *
 
 
 def exibir_menu():
